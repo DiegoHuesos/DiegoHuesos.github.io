@@ -1,6 +1,6 @@
 # Diego Hernández Delgado | Software Engineering Portfolio
 
-I use this site to introduce my work as a software engineer and share early browser projects I built while learning frontend development. [Visit the live portfolio](https://diegohuesos.github.io/).
+This site collects the browser projects I built as a computer engineering student at ITAM, when I was just getting started in software development. [Visit the live portfolio](https://diegohuesos.github.io/).
 
 ## Featured demos
 
