@@ -2,7 +2,8 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>To-do list</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.8.2/css/all.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
@@ -29,15 +30,16 @@
         //13  means enter button
         if(e.keyCode == 13 && $(".txtb").val() != "")
         {
-          var task = $("<div class='task'></div>").text($(".txtb").val());
-          var del = $("<i class='fas fa-trash-alt'></i>").click(function(){
+          var label = $("<span class='task-label'></span>").text($(".txtb").val());
+          var task = $("<div class='task'></div>").append(label);
+          var del = $("<button type='button' aria-label='Delete task'><i class='fas fa-trash-alt' aria-hidden='true'></i></button>").click(function(){
             var p = $(this).parent();
             p.fadeOut(function(){
               p.remove();
             });
           });
 
-          var check = $("<i class='fas fa-check'></i>").click(function(){
+          var check = $("<button type='button' aria-label='Complete task'><i class='fas fa-check' aria-hidden='true'></i></button>").click(function(){
             var p = $(this).parent();
             p.fadeOut(function(){
               $(".comp").append(p);
@@ -46,7 +48,7 @@
             $(this).remove();
           });
 
-          task.append(del,check);
+          task.append(check, del);
           $(".notcomp").append(task);
             //to clear the input
           $(".txtb").val("");

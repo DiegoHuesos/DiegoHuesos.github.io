@@ -12,6 +12,7 @@ body{
 
 
 .container{
+  width: 100%;
   max-width: 800px;
   margin: auto;
   padding: 10px;
@@ -36,12 +37,24 @@ h3{
   background: rgba(255,255,255,0.5);
   padding: 18px;
   margin: 6px 0;
-  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
-.task i{
-  float: right;
-  margin-left: 20px;
+.task-label{
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.task button{
+  flex: none;
+  min-width: 32px;
+  min-height: 32px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
   cursor: pointer;
 }
 

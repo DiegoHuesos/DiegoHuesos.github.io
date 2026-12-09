@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watch-it! Catalog</title>
+  <style>
+    body { max-width: 60rem; margin: auto; padding: 1.25rem; background: #f4f4f4; color: #222; font: 1rem/1.5 Arial, sans-serif; }
+    .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+    section { background: white; padding: 1rem; }
+    section:target { outline: 2px solid #222; }
+    img { width: 100%; height: 14rem; object-fit: contain; }
+    button { padding: .5rem .75rem; font: inherit; cursor: pointer; }
+    #checkout { margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="index.html#container-categories">Back to Watch-it!</a>
+    <h1>Watch catalog</h1>
+    <div class="catalog">
+    <section id="abstract">
+      <h2>Abstract</h2>
+      <img src="imagesWatches/Watches/AbstractWatches/1.-DALI.gif" alt="Dalí watch">
+      <h3>Dalí</h3>
+      <button type="button" data-watch="Dalí">Select Dalí</button>
+    </section>
+    <section id="wooden">
+      <h2>Wooden</h2>
+      <img src="imagesWatches/Watches/WoodWatches/1.-YEBUSHI.png" alt="Yebushi watch">
+      <h3>Yebushi</h3>
+      <button type="button" data-watch="Yebushi">Select Yebushi</button>
+    </section>
+    <section id="sport">
+      <h2>Sport</h2>
+      <img src="imagesWatches/Watches/SportWatches/2.%20GARMIN.jpg" alt="Garmin watch">
+      <h3>Garmin</h3>
+      <button type="button" data-watch="Garmin">Select Garmin</button>
+    </section>
+    <section id="smart">
+      <h2>Smart</h2>
+      <img src="imagesWatches/Watches/SmartWatches/2.-Q-EXPLORIST.jpeg" alt="Q Explorist watch">
+      <h3>Q Explorist</h3>
+      <button type="button" data-watch="Q Explorist">Select Q Explorist</button>
+    </section>
+    </div>
+    <section id="checkout" hidden>
+      <h2>Simulated checkout</h2>
+      <p>Selected watch: <strong id="selected-watch"></strong></p>
+      <p>This demo does not charge or collect payment information.</p>
+      <button id="confirm-order" type="button">Confirm demo order</button>
+      <p id="order-status" role="status"></p>
+    </section>
+  </main>
+  <script>
+    const checkout = document.querySelector('#checkout');
+    const selectedWatch = document.querySelector('#selected-watch');
+    const confirmOrder = document.querySelector('#confirm-order');
+    const orderStatus = document.querySelector('#order-status');
+
+    document.querySelectorAll('[data-watch]').forEach(button => {
+      button.addEventListener('click', () => {
+        selectedWatch.textContent = button.dataset.watch;
+        orderStatus.textContent = '';
+        confirmOrder.disabled = false;
+        checkout.hidden = false;
+        confirmOrder.focus();
+      });
+    });
+
+    confirmOrder.addEventListener('click', () => {
+      orderStatus.textContent = 'Demo order confirmed for ' + selectedWatch.textContent + '.';
+      confirmOrder.disabled = true;
+    });
+  </script>
+</body>
+</html>

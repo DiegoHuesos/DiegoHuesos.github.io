@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Watch-it!</title>
 	<link rel="stylesheet" type="text/css" href="./1-mainPageStyle.css">
 </head>
@@ -17,7 +19,7 @@
 				<li><a href="#container-categories">Watches</a></li>
 				<li><a href="#video2">Time</a></li>
 				<li><a href="#what-is">About us</a></li>
-				<li><a href="#">Contact</a></li>
+				<li><a href="#contact">Contact</a></li>
 			</ul>
 		</nav>
 	</div>
@@ -34,32 +36,32 @@
 			<div class="subtitle"><h1>Watches</h1></div>
 			
 			<div class="box-category">
-				<div id ="Abstract-img" class="img-category">
+				<a class="img-category" href="catalog.html#abstract">
 					<img src="./imagesWatches/Watches/AbstractWatches/1.-DALI.gif" alt="Abstract Watches">
 					<h1>ABSTRACT</h1>
-				</div>
+				</a>
 			</div>
 
 			<div class="box-category">
-				<div id ="Wooden-img" class="img-category">
+				<a class="img-category" href="catalog.html#wooden">
 					<img src="./imagesWatches/Watches/WoodWatches/1.-YEBUSHI.png" alt="Wooden Watches">
 					<h1>WOODEN</h1>
-				</div>
+				</a>
 			</div>
 			
 			<div class="box-category">
-				<div id ="Sport-img" class="img-category">
+				<a class="img-category" href="catalog.html#sport">
 					<img src="./imagesWatches/Watches/SportWatches/2. GARMIN.jpg" alt="Sport Watches">
 					<h1>SPORT</h1>
-				</div>
+				</a>
 			</div>
 			
 			
 			<div class="box-category">
-				<div id ="Smart-img" class="img-category">
+				<a class="img-category" href="catalog.html#smart">
 					<img src="./imagesWatches/Watches/SmartWatches/2.-Q-EXPLORIST.jpeg" alt="Smart Watches">
 					<h1>SMART</h1>
-				</div>	
+				</a>
 			</div>
 			
 		</div>
@@ -97,66 +99,12 @@
 
 	
 
-	<!--Contact-->
-	<div id="contact">
-
-
-	<div id="map">Maps from the office.</div>
-
-		<div id="contact-details">
-
-			
-
-			</div>
-				<h1>Contact</h1>
-				<p>watch-it@gmail.com</p>
-				<p>+55 3478 5643</p>
-				<h1>Follow us</h1>
-			</div>	
-
-			
-
-			<div id="follow-us">
-
-					<div class="cont-sm">
-						<img class="sc-img" src="./imagesWatches/SocialMediaLogos/Facebook1.png">
-					</div>
-					
-					<div class="cont-sm">
-						<img class="sc-img" src="./imagesWatches/SocialMediaLogos/insta1.png">
-					</div>
-					
-					<div class="cont-sm">
-						<img class="sc-img" src="./imagesWatches/SocialMediaLogos/Twitterbird.png">
-					</div>
-						
-			</div>
-
-		</div>	
-		
-		
-	</div>	
-
-
-	
-
-
-
-	<script>
-		function myMap() {
-		var mapOptions = {
-			center: new google.maps.LatLng(51.5, -0.12),
-			zoom: 10,
-			mapTypeId: google.maps.MapTypeId.HYBRID
-		}
-		var map = new google.maps.Map(document.getElementById("map"), mapOptions);
-		}
-		</script>
-		
-		<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBu-916DdpKAjTmJNIgngS6HL_kDIKU0aU&callback=myMap"></script>
-	
-
-
+	<section id="contact">
+		<h1>Contact</h1>
+		<p><a href="mailto:watch-it@gmail.com">watch-it@gmail.com</a></p>
+		<p>+55 3478 5643</p>
+		<p><a href="https://www.google.com/maps/search/?api=1&amp;query=51.5%2C-0.12">View the location on Google Maps</a></p>
+	</section>
 
 	<!--Footer-->
 	<footer id="main-footer">

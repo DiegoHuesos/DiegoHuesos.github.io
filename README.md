@@ -1,22 +1,28 @@
-# Diego Hernández Delgado
+# Diego Hernández Delgado | Software Engineering Portfolio
 
-My personal portfolio, hosted on [GitHub Pages](https://diegohuesos.github.io/). The homepage introduces my work as a software engineer and collects early experiments with HTML, CSS, and JavaScript.
+I use this site to introduce my work as a software engineer and share early browser projects I built while learning frontend development. [Visit the live portfolio](https://diegohuesos.github.io/).
 
 ## Featured demos
 
-- [Watch-It](projects/watch-it/index.html) is a storefront prototype with product pages and a simulated checkout.
-- [Canvas drawing](projects/canvas/dibujo.html) is an interactive drawing exercise.
-- [Tile game](projects/videoGame/villa.html) is an early browser game with keyboard controls.
-- [To-do list](projects/toDoList/index.html) is a small task-list interface.
+| Demo | What to try | Source |
+| --- | --- | --- |
+| [Watch-it](https://diegohuesos.github.io/projects/watch-it/index.html) | Open a watch category, select a watch, and confirm a simulated order. The demo accepts no payments. | [Storefront](projects/watch-it/index.html) · [Catalog](projects/watch-it/catalog.html) |
+| [Canvas drawing](https://diegohuesos.github.io/projects/canvas/dibujo.html) | Enter a line count such as `20` and choose **crear** to draw a geometric pattern. | [Drawing demo](projects/canvas/dibujo.html) |
+| [Villa Platzi](https://diegohuesos.github.io/projects/videoGame/villa.html) | Move the pig with the arrow keys. Select **Nuevo juego** to restart. | [Game](projects/videoGame/villa.html) |
+| [To-do list](https://diegohuesos.github.io/projects/toDoList/index.html) | Type a task and press **Enter**, then use the checkmark to complete it or the trash icon to delete it. | [Task list](projects/toDoList/index.html) |
 
 ## Run locally
 
-From the repository root, start a static server with Python 3.
+You need Python 3 to serve the files locally. From the root of the checkout, run the following command and open [the local preview](http://127.0.0.1:8000/).
 
-~~~sh
+```sh
 python -m http.server 8000 --bind 127.0.0.1
-~~~
+```
 
-Open [localhost:8000](http://localhost:8000). External styles and fonts require internet access.
+Press **Ctrl+C** in the terminal to stop the server. The portfolio and demos run from static files. Internet access is needed for externally hosted styles, icons, and scripts such as the to-do list’s jQuery dependency.
 
-Find my current experience on [LinkedIn](https://www.linkedin.com/in/diego-hd/).
+## How it’s built
+
+The homepage and demos use HTML, CSS, and JavaScript. The drawing and game demos use the browser’s Canvas API. The to-do list uses jQuery for event handling and animations. GitHub Pages serves the site from the repository.
+
+[Find me on LinkedIn](https://www.linkedin.com/in/diego-hd/).

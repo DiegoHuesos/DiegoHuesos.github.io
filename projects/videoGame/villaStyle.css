@@ -31,3 +31,28 @@ body{
 	box-sizing:border-box;
   text-align: center;
 }
+
+#sidebar a {
+  color: inherit;
+}
+
+@media (max-width: 1050px) {
+  .container {
+    width: auto;
+    height: auto;
+    margin: 1rem;
+  }
+
+  #main-block, #sidebar {
+    float: none;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 1rem;
+  }
+
+  #villaplatzi {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+}
