@@ -14,6 +14,10 @@ This site collects the browser projects I built as a computer engineering studen
 | [ID card generator](https://diegohuesos.github.io/projects/idRandom/id.html) | Click **Generar ID** to add a card, or click its **X** to remove it. | [Card generator](projects/idRandom/id.html) |
 | [Pyramid generator](https://diegohuesos.github.io/projects/pyramid/pyramid.html) | Enter a base size such as `20` and click **Generate**. | [Pyramid generator](projects/pyramid/pyramid.html) |
 | [ATM simulator](https://diegohuesos.github.io/projects/cajero/atm.html) | Enter a sample amount such as `60` and click **Extraer** to see the denominations. | [ATM simulator](projects/cajero/atm.html) |
+| [Animated 3D cube](https://diegohuesos.github.io/projects/cubeAnimation/example1.html) | Watch the blue cube rotate. | [Three.js demo](projects/cubeAnimation/example1.html) |
+| [Keyboard drawing](https://diegohuesos.github.io/projects/teclas/flechas.html) | Use the arrow keys to draw a line on the canvas. | [Drawing demo](projects/teclas/flechas.html) |
+| [Light switch](https://diegohuesos.github.io/projects/light/light.html) | Click **On** and **Off** to change the bulb image. | [Light switch](projects/light/light.html) |
+| [La Leyenda de Tifis](https://diegohuesos.github.io/projects/zelda/tifis.html) | Use the arrow keys to move Diana across the map. | [Game](projects/zelda/tifis.html) |
 
 ## Screenshots
 
@@ -54,6 +58,22 @@ This site collects the browser projects I built as a computer engineering studen
 ### Villa Platzi
 
 ![Villa Platzi game board with the pig, cows, score, and restart link](docs/screenshots/villa-platzi.jpg)
+
+### Animated 3D cube
+
+![Blue Three.js cube on a black background](docs/screenshots/three-js-cube.jpg)
+
+### Keyboard drawing
+
+![Blue line drawn on a canvas with the arrow keys](docs/screenshots/keyboard-drawing.jpg)
+
+### Light switch
+
+![Lit bulb between the On and Off controls](docs/screenshots/light-switch.jpg)
+
+### La Leyenda de Tifis
+
+![Diana and Liz on the tile map](docs/screenshots/legend-of-tifis.jpg)
 
 ## Run locally
 
